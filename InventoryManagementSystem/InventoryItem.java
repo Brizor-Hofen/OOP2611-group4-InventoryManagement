@@ -49,5 +49,8 @@ public class InventoryItem {
             this.stockQuantity = stockQuantity;
         }
     }
-
+    @Override
+    public String toString(){
+        return "ID: "+ itemId + ", " + "Name: " + itemName + ", " + "State: " + stockQuantity + ", " + "Limit: " + maxStockCapacity;
+    }
 }
