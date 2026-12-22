@@ -7,9 +7,7 @@
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="49cc80a4-84ed-4852-b489-50bba568b4de" name="Changes" comment="com">
-      <change beforePath="$PROJECT_DIR$/InventoryManagementSystem/InventoryItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/InventoryManagementSystem/InventoryItem.java" afterDir="false" />
-    </list>
+    <list default="true" id="49cc80a4-84ed-4852-b489-50bba568b4de" name="Changes" comment="7 step" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -152,6 +150,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="com" />
-    <option name="LAST_COMMIT_MESSAGE" value="com" />
+    <MESSAGE value="7 step" />
+    <option name="LAST_COMMIT_MESSAGE" value="7 step" />
   </component>
 </project>
