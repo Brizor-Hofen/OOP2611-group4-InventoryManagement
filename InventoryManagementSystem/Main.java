@@ -11,7 +11,6 @@ public class Main {
         items[2] = new InventoryItem("Sample C", 40, 100);
         displayItems(items);
 
-        // Step 10: repeat the menu until the user chooses 0.
         int choice;
         do {
             System.out.println("\n1. Display all objects");
@@ -25,7 +24,8 @@ public class Main {
             if (choice == 1) {
                 displayItems(items);
             } else if (choice >= 2 && choice <= 5) {
-                // Step 11: find the item by its ID.
+
+
                 int id = readInt(scanner, "Enter item ID: ");
                 InventoryItem selected = null;
                 for (InventoryItem item : items) {
