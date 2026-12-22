@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Inventory Management System" id="ad7OQh6dFv5yPIb1weYH">
+    <mxGraphModel dx="1466" dy="638" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-1" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="120" width="250" x="450" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-2" parent="7gUB1D0a7p44GGTCKKrv-1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#173450;strokeColor=#173450;strokeWidth=1.5;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#FFFFFF;align=center;spacing=0;spacingLeft=0;" value="Main" vertex="1">
+          <mxGeometry height="44" width="250" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-3" parent="7gUB1D0a7p44GGTCKKrv-1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F2F7FA;strokeColor=#173450;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="32" width="250" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-4" parent="7gUB1D0a7p44GGTCKKrv-1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#173450;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="44" width="250" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-5" parent="7gUB1D0a7p44GGTCKKrv-1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=4;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ main(args: String[]): void" vertex="1">
+          <mxGeometry height="26" width="250" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-6" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="598" width="550" x="820" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-7" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#096962;strokeColor=#096962;strokeWidth=1.5;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#FFFFFF;align=center;spacing=0;spacingLeft=0;" value="InventoryItem" vertex="1">
+          <mxGeometry height="44" width="550" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-8" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F2F7FA;strokeColor=#096962;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="146" width="550" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-9" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="- itemId: int" vertex="1">
+          <mxGeometry height="26" width="550" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-10" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="- itemName: String" vertex="1">
+          <mxGeometry height="26" width="550" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-11" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="- stockQuantity: int" vertex="1">
+          <mxGeometry height="26" width="550" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-12" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="- maxStockCapacity: int" vertex="1">
+          <mxGeometry height="26" width="550" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-13" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=4;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="- idGenerator: int = 1" vertex="1">
+          <mxGeometry height="26" width="550" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-14" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#096962;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="408" width="550" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-15" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ InventoryItem()" vertex="1">
+          <mxGeometry height="26" width="550" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-16" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ InventoryItem(itemName: String, stockQuantity: int," vertex="1">
+          <mxGeometry height="26" width="550" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-17" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="      maxStockCapacity: int)" vertex="1">
+          <mxGeometry height="26" width="550" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-18" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="26" width="550" y="276" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-19" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ getItemId(): int" vertex="1">
+          <mxGeometry height="26" width="550" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-20" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ getItemName(): String" vertex="1">
+          <mxGeometry height="26" width="550" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-21" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ getStockQuantity(): int" vertex="1">
+          <mxGeometry height="26" width="550" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-22" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ getMaxStockCapacity(): int" vertex="1">
+          <mxGeometry height="26" width="550" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-23" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ setItemName(value: String): void" vertex="1">
+          <mxGeometry height="26" width="550" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-24" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ setMaxStockCapacity(value: int): void" vertex="1">
+          <mxGeometry height="26" width="550" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-25" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="" vertex="1">
+          <mxGeometry height="26" width="550" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-26" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="- isValidQuantity(amount: int): boolean" vertex="1">
+          <mxGeometry height="26" width="550" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-27" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ restock(amount: int): boolean" vertex="1">
+          <mxGeometry height="26" width="550" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-28" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ sell(amount: int): boolean" vertex="1">
+          <mxGeometry height="26" width="550" y="536" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-29" parent="7gUB1D0a7p44GGTCKKrv-6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#172F44;align=left;spacing=0;spacingLeft=15;" value="+ toString(): String" vertex="1">
+          <mxGeometry height="26" width="550" y="562" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-30" edge="1" parent="1" source="7gUB1D0a7p44GGTCKKrv-1" style="endArrow=open;endFill=0;dashed=1;strokeWidth=1.5;strokeColor=#173450;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="7gUB1D0a7p44GGTCKKrv-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7gUB1D0a7p44GGTCKKrv-31" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#173450;align=center;spacing=0;spacingLeft=0;" value="«use»" vertex="1">
+          <mxGeometry height="32" width="120" x="700" y="537" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
