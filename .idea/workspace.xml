@@ -29,6 +29,65 @@
     &quot;accountId&quot;: &quot;f503b192-6eee-4221-91d9-8075d37722db&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000054323203873" />
+      <entry key="MS500" value="1.088510964888409" />
+      <entry key="S2" value="1.545442869672589" />
+      <entry key="S5" value="1.784692871887289" />
+      <entry key="S10" value="1.885828917956108" />
+      <entry key="S30" value="1.9603951346339856" />
+      <entry key="S60" value="1.979997517667257" />
+      <entry key="M2" value="1.9899482398930042" />
+      <entry key="M5" value="1.9959671059847277" />
+      <entry key="M10" value="1.9979815158532386" />
+      <entry key="M15" value="1.9986538907979798" />
+      <entry key="M30" value="1.999326718745166" />
+      <entry key="H1" value="1.9996633026900437" />
+      <entry key="H2" value="1.9998316371720009" />
+      <entry key="H4" value="1.999915815042447" />
+      <entry key="D1" value="1.9999859686815555" />
+      <entry key="W1" value="1.9999979955138825" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9075226413074953" />
+      <entry key="MS500" value="1.0617753143281348" />
+      <entry key="S2" value="1.5286374694991396" />
+      <entry key="S5" value="1.7758227173606902" />
+      <entry key="S10" value="1.880938023163079" />
+      <entry key="S30" value="1.9586526180234491" />
+      <entry key="S60" value="1.9791114961772178" />
+      <entry key="M2" value="1.9895014810507758" />
+      <entry key="M5" value="1.9957874954789614" />
+      <entry key="M10" value="1.9978915588162514" />
+      <entry key="M15" value="1.99859388566393" />
+      <entry key="M30" value="1.999296699278534" />
+      <entry key="H1" value="1.9996482887296538" />
+      <entry key="H2" value="1.999824129134766" />
+      <entry key="H4" value="1.9999120607595353" />
+      <entry key="D1" value="1.9999853429310264" />
+      <entry key="W1" value="1.9999979061200508" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
   &quot;fromUser&quot;: false
@@ -78,5 +137,9 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="com" />
+    <option name="LAST_COMMIT_MESSAGE" value="com" />
   </component>
 </project>
