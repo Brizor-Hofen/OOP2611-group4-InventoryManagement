@@ -8,30 +8,31 @@ public class InventoryItem {
     public int getItemId() {
         return itemId;
     }
-
     public String getItemName() {
         return itemName;
     }
-
     public int getStockQuantity() {
         return stockQuantity;
     }
-
     public int getMaxStockCapacity() {
         return maxStockCapacity;
     }
 
-    public void setItemName(String itemName) {
-        this.itemName = itemName;
+    public void setItemName(String value) {
+        if (value!= null && !value.trim().isEmpty()){
+            this.itemName = value;}
     }
-
     public void setStockQuantity(int stockQuantity) {
         this.stockQuantity = stockQuantity;
     }
-
-    public void setMaxStockCapacity(int maxStockCapacity) {
-        this.maxStockCapacity = maxStockCapacity;
+    public void setMaxStockCapacity(int value) {
+        if (value>0 && value >=stockQuantity){
+            maxStockCapacity = value;}
     }
+    public boolean isValidQuantity(int amount){
+        return amount > 0;
+    }
+
     public InvetoryItem() {
         itemId = idGenerator++;
         itemName = "Unknown";
