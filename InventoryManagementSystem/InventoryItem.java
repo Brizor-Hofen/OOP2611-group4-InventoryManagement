@@ -33,7 +33,7 @@ public class InventoryItem {
         return amount > 0;
     }
 
-    public InvetoryItem() {
+    public InventoryItem() {
         itemId = idGenerator++;
         itemName = "Unknown";
         stockQuantity = 0;
@@ -42,7 +42,7 @@ public class InventoryItem {
 
     public InventoryItem(String itemName, int stockQuantity, int maxStockCapacity) {
         this();
-        setItemName();
+        setItemName(itemName);
         setMaxStockCapacity(maxStockCapacity);
         this.stockQuantity = 0;
         if(stockQuantity >= 0 && stockQuantity <= this.maxStockCapacity) {
