@@ -49,20 +49,5 @@ public class InventoryItem {
             this.stockQuantity = stockQuantity;
         }
     }
-    public boolean restock(int amount) {
-        if (!isValidQuantity(amount) || amount > maxStockCapacity - stockQuantity) {
-            return false;
-        }
-        stockQuantity += amount;
-        return true;
-    }
-    public boolean sell(int amount) {
-        if (!isValidQuantity(amount) || amount > stockQuantity) {
-            return false;
-        }
-        stockQuantity -= amount;
-        return true;
-    }
-
 
 }
