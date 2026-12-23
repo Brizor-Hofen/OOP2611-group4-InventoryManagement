@@ -7,8 +7,8 @@
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="49cc80a4-84ed-4852-b489-50bba568b4de" name="Changes" comment="finally fixed some issues and added step 10 n 11">
-      <change beforePath="$PROJECT_DIR$/.idea/OOP2611-group4-InventoryManagement.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/OOP2611-group4-InventoryManagement.iml" afterDir="false" />
+    <list default="true" id="49cc80a4-84ed-4852-b489-50bba568b4de" name="Changes" comment="minor changes">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,61 +32,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0421838499369083" />
-      <entry key="MS500" value="1.694121796569616" />
-      <entry key="S2" value="3.1163657080563456" />
-      <entry key="S5" value="5.4207581226492145" />
-      <entry key="S10" value="8.616995684121923" />
-      <entry key="S30" value="13.992863972559475" />
-      <entry key="S60" value="16.21763511708309" />
-      <entry key="M2" value="17.53021685482956" />
-      <entry key="M5" value="18.39816149816959" />
-      <entry key="M10" value="19.28624378155353" />
-      <entry key="M15" value="21.629598459243432" />
-      <entry key="M30" value="32.95882510084239" />
-      <entry key="H1" value="50.907671165051646" />
-      <entry key="H2" value="67.47777152200386" />
-      <entry key="H4" value="78.85574805588197" />
-      <entry key="D1" value="90.42268743845584" />
-      <entry key="W1" value="92.6260193558029" />
+      <entry key="MS100" value="1.0004221391852188" />
+      <entry key="MS500" value="1.3369192887455945" />
+      <entry key="S2" value="2.9052434134505063" />
+      <entry key="S5" value="4.251114044086889" />
+      <entry key="S10" value="4.998523503832932" />
+      <entry key="S30" value="5.632181206671845" />
+      <entry key="S60" value="5.825463450178627" />
+      <entry key="M2" value="6.420581524147386" />
+      <entry key="M5" value="10.452546627984328" />
+      <entry key="M10" value="15.509409619223597" />
+      <entry key="M15" value="19.50492338229699" />
+      <entry key="M30" value="32.04912089264276" />
+      <entry key="H1" value="51.26022241085006" />
+      <entry key="H2" value="69.62560408945481" />
+      <entry key="H4" value="82.57198034089048" />
+      <entry key="D1" value="95.98088862743829" />
+      <entry key="W1" value="98.56123209647231" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="3.370761306725189E-231" />
-      <entry key="S10" value="9.883932888580757E-116" />
-      <entry key="S30" value="1.4252336470568553E-38" />
-      <entry key="S60" value="3.6034935720854974E-19" />
-      <entry key="M2" value="2.072610153686055E-9" />
-      <entry key="M5" value="0.0017737706145748895" />
-      <entry key="M10" value="0.19298033888647015" />
-      <entry key="M15" value="0.953666456006675" />
-      <entry key="M30" value="4.820937981789851" />
-      <entry key="H1" value="10.941775290356576" />
-      <entry key="H2" value="16.52514871553042" />
-      <entry key="H4" value="20.321223376961427" />
-      <entry key="D1" value="24.150643031458827" />
-      <entry key="W1" value="24.87684028981664" />
+      <entry key="S5" value="6.054525842817339E-268" />
+      <entry key="S10" value="4.1889565585156084E-134" />
+      <entry key="S30" value="1.07056101152471E-44" />
+      <entry key="S60" value="3.1231038794924295E-22" />
+      <entry key="M2" value="6.10167343831867E-11" />
+      <entry key="M5" value="4.3298214882384615E-4" />
+      <entry key="M10" value="0.09534530942986053" />
+      <entry key="M15" value="0.5960106484788927" />
+      <entry key="M30" value="3.8111873696247516" />
+      <entry key="H1" value="9.728640816849293" />
+      <entry key="H2" value="15.58215663050239" />
+      <entry key="H4" value="19.732901328230685" />
+      <entry key="D1" value="24.032680590740334" />
+      <entry key="W1" value="24.85944534102899" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9592752360240967" />
-      <entry key="MS500" value="1.6673141370989715" />
-      <entry key="S2" value="3.10423831346536" />
-      <entry key="S5" value="5.411271383986586" />
-      <entry key="S10" value="8.607406636109879" />
-      <entry key="S30" value="13.986162864025514" />
-      <entry key="S60" value="16.213471049653837" />
-      <entry key="M2" value="17.527885886910585" />
-      <entry key="M5" value="18.398916508500918" />
-      <entry key="M10" value="19.477604273617235" />
-      <entry key="M15" value="22.57919603971856" />
-      <entry key="M30" value="37.769956053440595" />
-      <entry key="H1" value="61.838292704543626" />
-      <entry key="H2" value="83.99446755042938" />
-      <entry key="H4" value="99.17176299584004" />
-      <entry key="D1" value="114.57229680054873" />
-      <entry key="W1" value="117.50270748564088" />
+      <entry key="MS100" value="0.9079152509695312" />
+      <entry key="MS500" value="1.3124866876903631" />
+      <entry key="S2" value="2.8890829819312454" />
+      <entry key="S5" value="4.240430786038873" />
+      <entry key="S10" value="4.99197506983698" />
+      <entry key="S30" value="5.629654834677479" />
+      <entry key="S60" value="5.8241479460039445" />
+      <entry key="M2" value="6.419844296386434" />
+      <entry key="M5" value="10.452460384666312" />
+      <entry key="M10" value="15.603818821065492" />
+      <entry key="M15" value="20.09830046958296" />
+      <entry key="M30" value="35.85250994460536" />
+      <entry key="H1" value="60.97892340821514" />
+      <entry key="H2" value="85.19977902124243" />
+      <entry key="H4" value="102.29981834312741" />
+      <entry key="D1" value="120.01253965107786" />
+      <entry key="W1" value="123.42052524868282" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -98,31 +98,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "CidrDebugProfileConversion": "true",
-    "CidrDebugProfileConversion262": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.RadMigrateCodeStyle": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;CidrDebugProfileConversion262&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -158,6 +158,7 @@
     <MESSAGE value="com" />
     <MESSAGE value="7 step" />
     <MESSAGE value="finally fixed some issues and added step 10 n 11" />
-    <option name="LAST_COMMIT_MESSAGE" value="finally fixed some issues and added step 10 n 11" />
+    <MESSAGE value="minor changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="minor changes" />
   </component>
 </project>
